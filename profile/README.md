@@ -1,4 +1,4 @@
-# Sky Logis (`skylogis-project`)
+# 하늘로지스 (`skylogis-project`)
 
 하이브리드 기업 환경(**하늘로지스, Sky Logis**)을 대상으로 클라우드·온프레미스 인프라 구축, 공격 시나리오 재현, 침해사고 대응(DFIR), AI 기반 로그 원인 분석 및 보안 조치를 수행하는 프로젝트 조직입니다.
 
